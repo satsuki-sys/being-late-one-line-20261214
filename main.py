@@ -16,13 +16,21 @@ Revision: the toddler-hug line was tightened into a single flowing
 sentence — "one last hug ... turned into an encore" carries the joke
 without a second setup, and "leaving mid-performance felt rude" gives
 it a dry, warm close a real person would actually send.
+
+Why this one wins: it's specific (toddler, not "family stuff"), it
+admits the lateness up front with a number, and the performance
+metaphor stays consistent — hug, encore, mid-performance — so the
+excuse reads like a text you'd actually receive, not a setup hunting
+for a punchline. The fridge-shoe line was funnier on paper but less
+believable; the elevator line blamed infrastructure, which is exactly
+what a real late person would say and exactly what nobody believes.
 """
 
 import os
 
 ENTRY = (
-    "Sorry, 10 minutes late — one last hug from my toddler turned "
-    "into an encore, and leaving mid-performance felt rude."
+    "Sorry, 10 minutes late — one last hug from my toddler got "
+    "an encore, and walking out mid-performance felt rude."
 )
 
 
